@@ -1,225 +1,11 @@
 {
-  "generated_at": "2026-12-20T15:56:05.718412+00:00",
+  "generated_at": "2026-12-21T20:01:21.253855+00:00",
   "date_tz": "America/Sao_Paulo",
   "daily_history": {
     "days": 14,
     "timezone": "America/Sao_Paulo",
-    "last_complete_date": "2026-12-19",
+    "last_complete_date": "2026-12-20",
     "items": [
-      {
-        "date": "2026-12-06",
-        "start_at": "2026-12-06T00:00:00-03:00",
-        "end_at": "2026-12-07T00:00:00-03:00",
-        "event_counts": {},
-        "funnels": {
-          "entry_geo": {
-            "title": "进入与定位",
-            "desc": "首次进入后的定位授权路径；geo 事件从 2026-07-27 修复后开始积累，历史不可回溯。",
-            "steps": [
-              {
-                "event": "page_view",
-                "label": "进入页面",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "geo_modal_show",
-                "label": "弹出定位弹窗",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "geo_modal_allow",
-                "label": "点击允许定位",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "geo_granted",
-                "label": "系统定位成功",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              }
-            ],
-            "side_steps": [
-              {
-                "event": "geo_modal_deny",
-                "label": "点击拒绝定位",
-                "count": 0
-              },
-              {
-                "event": "geo_denied",
-                "label": "系统定位失败/拒绝",
-                "count": 0
-              }
-            ],
-            "future_steps": []
-          },
-          "map_path": {
-            "title": "地图路径",
-            "desc": "用户直接点地图 marker 的消费路径；event_card_show 待新版前端上线后补入。",
-            "steps": [
-              {
-                "event": "page_view",
-                "label": "进入页面",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "marker_click",
-                "label": "点击地图点位",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "news_open",
-                "label": "打开原文",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              }
-            ],
-            "side_steps": [],
-            "future_steps": [
-              {
-                "event": "event_card_show",
-                "label": "事件卡片曝光"
-              }
-            ]
-          },
-          "list_path": {
-            "title": "列表路径",
-            "desc": "用户上滑/看到列表后点击新闻的消费路径。",
-            "steps": [
-              {
-                "event": "page_view",
-                "label": "进入页面",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "list_item_exposure",
-                "label": "列表内容曝光",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "list_item_click",
-                "label": "点击列表新闻",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "news_open",
-                "label": "打开原文",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              }
-            ],
-            "side_steps": [],
-            "future_steps": []
-          },
-          "city_path": {
-            "title": "城市切换",
-            "desc": "城市选择弹窗的发现、搜索和切换路径。",
-            "steps": [
-              {
-                "event": "city_button_show",
-                "label": "城市按钮曝光",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "city_modal_open",
-                "label": "打开城市弹窗",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "city_search",
-                "label": "搜索城市",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "city_switch",
-                "label": "成功切换城市",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              }
-            ],
-            "side_steps": [
-              {
-                "event": "city_modal_cancel",
-                "label": "取消城市弹窗",
-                "count": 0
-              }
-            ],
-            "future_steps": []
-          },
-          "filter_path": {
-            "title": "类型筛选",
-            "desc": "顶部犯罪类型筛选曝光到主动切换。",
-            "steps": [
-              {
-                "event": "type_filter_show",
-                "label": "类型筛选曝光",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              },
-              {
-                "event": "type_filter",
-                "label": "切换类型筛选",
-                "count": 0,
-                "from_prev_rate": null,
-                "from_start_rate": null,
-                "data_status": "zero_or_missing"
-              }
-            ],
-            "side_steps": [],
-            "future_steps": []
-          }
-        },
-        "summary": {
-          "page_view": 0,
-          "geo_modal_show": 0,
-          "marker_click": 0,
-          "list_item_exposure": 0,
-          "list_item_click": 0,
-          "news_open": 0
-        }
-      },
       {
         "date": "2026-12-07",
         "start_at": "2026-12-07T00:00:00-03:00",
@@ -3001,44 +2787,250 @@
           "list_item_click": 0,
           "news_open": 0
         }
+      },
+      {
+        "date": "2026-12-20",
+        "start_at": "2026-12-20T00:00:00-03:00",
+        "end_at": "2026-12-21T00:00:00-03:00",
+        "event_counts": {},
+        "funnels": {
+          "entry_geo": {
+            "title": "进入与定位",
+            "desc": "首次进入后的定位授权路径；geo 事件从 2026-07-27 修复后开始积累，历史不可回溯。",
+            "steps": [
+              {
+                "event": "page_view",
+                "label": "进入页面",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "geo_modal_show",
+                "label": "弹出定位弹窗",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "geo_modal_allow",
+                "label": "点击允许定位",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "geo_granted",
+                "label": "系统定位成功",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              }
+            ],
+            "side_steps": [
+              {
+                "event": "geo_modal_deny",
+                "label": "点击拒绝定位",
+                "count": 0
+              },
+              {
+                "event": "geo_denied",
+                "label": "系统定位失败/拒绝",
+                "count": 0
+              }
+            ],
+            "future_steps": []
+          },
+          "map_path": {
+            "title": "地图路径",
+            "desc": "用户直接点地图 marker 的消费路径；event_card_show 待新版前端上线后补入。",
+            "steps": [
+              {
+                "event": "page_view",
+                "label": "进入页面",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "marker_click",
+                "label": "点击地图点位",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "news_open",
+                "label": "打开原文",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              }
+            ],
+            "side_steps": [],
+            "future_steps": [
+              {
+                "event": "event_card_show",
+                "label": "事件卡片曝光"
+              }
+            ]
+          },
+          "list_path": {
+            "title": "列表路径",
+            "desc": "用户上滑/看到列表后点击新闻的消费路径。",
+            "steps": [
+              {
+                "event": "page_view",
+                "label": "进入页面",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "list_item_exposure",
+                "label": "列表内容曝光",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "list_item_click",
+                "label": "点击列表新闻",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "news_open",
+                "label": "打开原文",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              }
+            ],
+            "side_steps": [],
+            "future_steps": []
+          },
+          "city_path": {
+            "title": "城市切换",
+            "desc": "城市选择弹窗的发现、搜索和切换路径。",
+            "steps": [
+              {
+                "event": "city_button_show",
+                "label": "城市按钮曝光",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "city_modal_open",
+                "label": "打开城市弹窗",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "city_search",
+                "label": "搜索城市",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "city_switch",
+                "label": "成功切换城市",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              }
+            ],
+            "side_steps": [
+              {
+                "event": "city_modal_cancel",
+                "label": "取消城市弹窗",
+                "count": 0
+              }
+            ],
+            "future_steps": []
+          },
+          "filter_path": {
+            "title": "类型筛选",
+            "desc": "顶部犯罪类型筛选曝光到主动切换。",
+            "steps": [
+              {
+                "event": "type_filter_show",
+                "label": "类型筛选曝光",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              },
+              {
+                "event": "type_filter",
+                "label": "切换类型筛选",
+                "count": 0,
+                "from_prev_rate": null,
+                "from_start_rate": null,
+                "data_status": "zero_or_missing"
+              }
+            ],
+            "side_steps": [],
+            "future_steps": []
+          }
+        },
+        "summary": {
+          "page_view": 0,
+          "geo_modal_show": 0,
+          "marker_click": 0,
+          "list_item_exposure": 0,
+          "list_item_click": 0,
+          "news_open": 0
+        }
       }
     ],
     "errors": {
-      "2026-12-06": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::5d769-1797782164757-4319f4538736\n",
-      "2026-12-07": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::6bns9-1797782164804-88436153967d\n",
-      "2026-12-08": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::b22jw-1797782164859-d128ec503bd2\n",
-      "2026-12-09": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::rcxhg-1797782164918-754e191b9f2b\n",
-      "2026-12-10": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::z5hkq-1797782165030-7b7f5708103f\n",
-      "2026-12-11": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::bgxzx-1797782165104-a4683d613ca4\n",
-      "2026-12-12": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::c4n2k-1797782165153-c38d99044a5e\n",
-      "2026-12-13": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::ltsfk-1797782165211-16ba9d3614d9\n",
-      "2026-12-14": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::zq468-1797782165265-616495ae9e6d\n",
-      "2026-12-15": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::97lmz-1797782165323-48530e9bfa5a\n",
-      "2026-12-16": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::9qn7r-1797782165363-544f6d818b94\n",
-      "2026-12-17": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::f5tcd-1797782165434-944e35955301\n",
-      "2026-12-18": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::988b7-1797782165566-8e146274587d\n",
-      "2026-12-19": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::jvst8-1797782165704-ab014adc260c\n"
+      "2026-12-07": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::5j762-1797883279980-2a768c7391d3\n",
+      "2026-12-08": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::ddbfs-1797883280075-bbfc4da7e51e\n",
+      "2026-12-09": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::tbnxd-1797883280157-4b069e9e8914\n",
+      "2026-12-10": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::g77wq-1797883280238-032e50146bc5\n",
+      "2026-12-11": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::z8bwm-1797883280381-a18cf538e4de\n",
+      "2026-12-12": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::cdmnf-1797883280459-f248bb1b350b\n",
+      "2026-12-13": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::2n78t-1797883280540-6429f1ef099e\n",
+      "2026-12-14": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::wv6tz-1797883280629-8e46e0a1e614\n",
+      "2026-12-15": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::jsn2z-1797883280755-a9de3ee4cd81\n",
+      "2026-12-16": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::d2p9x-1797883280874-a413173a793c\n",
+      "2026-12-17": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::rfsvw-1797883280953-dfc7cf5d9792\n",
+      "2026-12-18": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::cn57n-1797883281030-f6184a44d76a\n",
+      "2026-12-19": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::2n78t-1797883281106-dd3a115bc41e\n",
+      "2026-12-20": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::d2p9x-1797883281229-3c39c24cf95b\n"
     },
     "retention": {
       "timezone": "America/Sao_Paulo",
       "definition": "D0 活跃用户中，D1 也活跃的用户数 / D0 活跃用户数；优先 daily_active，缺失时 page_view 兜底。",
       "latest": {
-        "cohort_date": "2026-12-18",
-        "return_date": "2026-12-19",
+        "cohort_date": "2026-12-19",
+        "return_date": "2026-12-20",
         "cohort_users": 0,
         "returned_next_day": 0,
         "d1_rate": null,
         "source": "page_view_fallback"
       },
       "items": [
-        {
-          "cohort_date": "2026-12-06",
-          "return_date": "2026-12-07",
-          "cohort_users": 0,
-          "returned_next_day": 0,
-          "d1_rate": null,
-          "source": "page_view_fallback"
-        },
         {
           "cohort_date": "2026-12-07",
           "return_date": "2026-12-08",
@@ -3134,6 +3126,14 @@
           "returned_next_day": 0,
           "d1_rate": null,
           "source": "page_view_fallback"
+        },
+        {
+          "cohort_date": "2026-12-19",
+          "return_date": "2026-12-20",
+          "cohort_users": 0,
+          "returned_next_day": 0,
+          "d1_rate": null,
+          "source": "page_view_fallback"
         }
       ],
       "data_status": "insufficient_data"
@@ -3143,22 +3143,14 @@
     "timezone": "America/Sao_Paulo",
     "definition": "D0 活跃用户中，D1 也活跃的用户数 / D0 活跃用户数；优先 daily_active，缺失时 page_view 兜底。",
     "latest": {
-      "cohort_date": "2026-12-18",
-      "return_date": "2026-12-19",
+      "cohort_date": "2026-12-19",
+      "return_date": "2026-12-20",
       "cohort_users": 0,
       "returned_next_day": 0,
       "d1_rate": null,
       "source": "page_view_fallback"
     },
     "items": [
-      {
-        "cohort_date": "2026-12-06",
-        "return_date": "2026-12-07",
-        "cohort_users": 0,
-        "returned_next_day": 0,
-        "d1_rate": null,
-        "source": "page_view_fallback"
-      },
       {
         "cohort_date": "2026-12-07",
         "return_date": "2026-12-08",
@@ -3254,12 +3246,20 @@
         "returned_next_day": 0,
         "d1_rate": null,
         "source": "page_view_fallback"
+      },
+      {
+        "cohort_date": "2026-12-19",
+        "return_date": "2026-12-20",
+        "cohort_users": 0,
+        "returned_next_day": 0,
+        "d1_rate": null,
+        "source": "page_view_fallback"
       }
     ],
     "data_status": "insufficient_data"
   },
   "overview": {
-    "generated_at": "2026-12-20T15:56:04.712182+00:00",
+    "generated_at": "2026-12-21T20:01:19.918361+00:00",
     "health": {
       "data_freshness": "ok",
       "frontend": "ok",
@@ -3467,22 +3467,14 @@
       "timezone": "America/Sao_Paulo",
       "definition": "D0 活跃用户中，D1 也活跃的用户数 / D0 活跃用户数；优先 daily_active，缺失时 page_view 兜底。",
       "latest": {
-        "cohort_date": "2026-12-18",
-        "return_date": "2026-12-19",
+        "cohort_date": "2026-12-19",
+        "return_date": "2026-12-20",
         "cohort_users": 0,
         "returned_next_day": 0,
         "d1_rate": null,
         "source": "page_view_fallback"
       },
       "items": [
-        {
-          "cohort_date": "2026-12-06",
-          "return_date": "2026-12-07",
-          "cohort_users": 0,
-          "returned_next_day": 0,
-          "d1_rate": null,
-          "source": "page_view_fallback"
-        },
         {
           "cohort_date": "2026-12-07",
           "return_date": "2026-12-08",
@@ -3578,6 +3570,14 @@
           "returned_next_day": 0,
           "d1_rate": null,
           "source": "page_view_fallback"
+        },
+        {
+          "cohort_date": "2026-12-19",
+          "return_date": "2026-12-20",
+          "cohort_users": 0,
+          "returned_next_day": 0,
+          "d1_rate": null,
+          "source": "page_view_fallback"
         }
       ],
       "data_status": "insufficient_data"
@@ -3666,8 +3666,8 @@
     "last_24h": {},
     "last_7d": {},
     "errors": {
-      "24h": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::q4bp5-1797782164596-c146f6f113ef\n",
-      "7d": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::bbw9q-1797782164700-998c01e917b9\n"
+      "24h": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::599dj-1797883279795-61750e4764c7\n",
+      "7d": "HTTP 402: Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::28cqw-1797883279899-c2291a25f034\n"
     }
   },
   "funnels": {
